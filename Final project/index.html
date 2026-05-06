@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Top 5 Best-Selling Games on Steam</title>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+        
+        <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background: #f9f9f9;
+            color: #222;
+        }
+
+        h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2rem;
+            border-bottom: 3px solid #000000;
+            padding-bottom: 10px;
+            margin-bottom: 8px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 12px;
+            list-style: none;
+            padding: 0;
+            flex-wrap: wrap;
+            margin-bottom: 36px;
+        }
+
+        nav a {
+            text-decoration: none;
+            background: #1b8fe8;
+            color: white;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            background: #0d5fa3;
+        }
+
+        .game {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 36px;
+            align-items: flex-start;
+        }
+
+        .game img {
+            width: 130px;
+            flex-shrink: 0;
+            border-radius: 6px;
+            box-shadow: 2px 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .game-info h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.25rem;
+            margin: 0 0 4px;
+        }
+
+        .game-info .meta {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 8px;
+        }
+
+        .game-info p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 0 0 36px;
+        }
+
+        footer {
+            margin-top: 48px;
+            font-size: 0.85rem;
+            color: #888;
+            border-top: 1px solid #ddd;
+        }
+
+        footer a { color: #1b8fe8; }
+        </style>
+    </head>
+    
+    <body>
+
+        <h1>Top 5 Best-Selling Games on Steam</h1>
+
+        <nav>
+        <ul>
+            <li><a href="#one">#1 CS2</a></li>
+            <li><a href="#two">#2 Apex Legends</a></li>
+            <li><a href="#three">#3 Forza Horizon 6</a></li>
+            <li><a href="#four">#4 Dead as Disco</a></li>
+            <li><a href="#five">#5 Heroes of Might and Magic</a></li>
+        </ul>
+        </nav>
+
+        <main id="main">
+
+        <!-- #1 Counter-Strike 2 -->
+        <div class="game" id="one">
+            <img
+            src="image\CS2_Cover_Art.jpg" alt="Counter-Strike 2 cover art"/>
+            <div class="game-info">
+            <h2>#1 — Counter-Strike 2</h2>
+            <p class="meta">Released Sep 2023 · Free to Play · Tactical Shooter</p>
+            <p>
+                The most-played game on Steam by a wide margin. CS2 is a round-based tactical shooter
+                where teams compete to plant or defuse a bomb. It replaced CS:GO in 2023 with upgraded
+                visuals and smoother gameplay, and regularly draws over a million players online at once.
+            </p>
+            </div>
+        </div>
+        <hr class="divider" />
+
+        <!-- #2 Apex Legends -->
+        <div class="game" id="two">
+            <img
+            src="image\Apex_legends_cover.jpg" alt="Apex Legends cover art"/>
+            <div class="game-info">
+            <h2>#2 — Apex Legends™</h2>
+            <p class="meta">Released Nov 2020 (Steam) · Free to Play · Battle Royale Hero Shooter</p>
+            <p>
+                Developed by Respawn Entertainment, Apex Legends dropped with no prior announcement
+                and exploded in popularity overnight. Players choose from a roster of unique Legends,
+                each with special abilities, and squad up to outlast other teams on ever-shrinking maps.
+                Its fluid movement and polished gunplay set it apart from other battle royale games.
+            </p>
+            </div>
+        </div>
+        <hr class="divider" />
+
+        <!-- #3 Forza Horizon 6 -->
+        <div class="game" id="three">
+            <img
+            src="image\Forza_Horizon_6_key_art.jpeg" alt="Forza Horizon 6 cover art"/>
+            <div class="game-info">
+            <h2>#3 — Forza Horizon 6</h2>
+            <p class="meta">Released May 2026 · $69.99 · Open World Racing</p>
+            <p>
+                The latest entry in Microsoft's beloved open-world racing series. Forza Horizon 6
+                drops players into a massive, beautifully crafted map filled with hundreds of cars,
+                seasonal events, and online races. Known for its stunning visuals and accessibility,
+                it appeals to both hardcore racing fans and casual players alike.
+            </p>
+            </div>
+        </div>
+        <hr class="divider" />
+
+        <!-- #4 Dead as Disco -->
+        <div class="game" id="four">
+            <img
+            src="image\images.jpg" alt="Dead as Disco cover art"/>
+            <div class="game-info">
+            <h2>#4 — Dead as Disco</h2>
+            <p class="meta">Released Feb 2026 · $7.99 · Action</p>
+            <p>
+                A groovy and offbeat action game with a vibrant disco aesthetic. Dead as Disco caught
+                players' attention with its unique style, upbeat soundtrack, and fast-paced gameplay.
+                Despite being a smaller title, it quickly climbed the Steam charts thanks to strong
+                word of mouth and its highly entertaining personality.
+            </p>
+            </div>
+        </div>
+        <hr class="divider" />
+
+        <!-- #5 Heroes of Might and Magic: Olden Era -->
+        <div class="game" id="five">
+            <img
+            src="image\Heroes_of_Might_and_Magic_Olden_Era_Cover_Art.png" alt="Heroes of Might and Magic Olden Era cover art"/>
+            <div class="game-info">
+            <h2>#5 — Heroes of Might and Magic: Olden Era</h2>
+            <p class="meta">Released Feb 2026 · $59.99 · Turn-Based Strategy</p>
+            <p>
+                A return to the classic Heroes of Might and Magic formula that fans have been waiting
+                decades for. Olden Era is a turn-based strategy game where players build armies, explore
+                fantasy maps, and battle rival heroes. Its release was eagerly anticipated by a loyal
+                fanbase who grew up with the legendary series.
+            </p>
+            </div>
+        </div>
+
+        </main>
+
+        <footer>
+        <p>
+            Source: <a href="https://steamdb.info/stats/globaltopsellers/" target="_blank" rel="noopener">SteamDB — Global Top Sellers</a>
+        </p>
+        </footer>
+
+    </body>
+</html>
